@@ -1,5 +1,5 @@
 {
-  "enabled": true,
-  "baseBranches": ["main"],
-  "extends": ["github>IPS-Hosting/renovate-config"]
+	"enabled": true,
+	"baseBranchPatterns": ["main"],
+	"extends": ["github>IPS-Hosting/renovate-config"]
 }
